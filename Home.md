@@ -1,3 +1,11 @@
-Welcome to the ouas2019 wiki!
+The idea is to transform the scenario of the game from fighting on top of the skyscrapers to the roof of the dome of Milan.
+The original game had a routine that was generating 10 buildings at random heights. The first attempt was to fix the heights to reproduce the skyline of the dome:
 
 ![](https://github.com/rmanicardi/ouas2019/raw/master/docs/blog/IMG-5735.jpg)
+
+But I wasn't happy about the result to I ended up in drawing a fixed scenario:
+
+![](https://github.com/rmanicardi/ouas2019/raw/master/docs/blog/IMG-5762.jpg)
+
+Then it was time for the music. I wanted to minimise the effort and reuse as much as possible the logic used to play the notes but I had to work on it a bit too.
+As first step I remapped the basic twelve notes in an array then evolved the basic logic to declare the music track
