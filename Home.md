@@ -8,4 +8,10 @@ But I wasn't happy about the result to I ended up in drawing a fixed scenario:
 ![](https://github.com/rmanicardi/ouas2019/raw/master/docs/blog/IMG-5762.jpg)
 
 Then it was time for the music. I wanted to minimise the effort and reuse as much as possible the logic used to play the notes but I had to work on it a bit too.
-As first step I remapped the basic twelve notes in an array then evolved the basic logic to declare the music track
+As first step I remapped the basic twelve notes in an array then evolved the basic logic to declare the music track. The original approach was to use a string in which each character's PETSCII index represented the index of the note frequency defined in the note's array. Octave and note's duration was defined before playing each note sequence.
+I've evolved this logic by defining a triple of characters with duration, note index and octave to get more flexibility.
+
+I then had to get the right notes to play for [a famous popular song of Milan](http://www.canzon.milan.it/spartiti/Madonina%20spartito.gif) and map them with the right sequence of characters:
+![](https://github.com/rmanicardi/ouas2019/raw/master/docs/blog/IMG-5818.jpg)
+
+
