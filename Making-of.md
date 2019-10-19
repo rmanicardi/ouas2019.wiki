@@ -15,7 +15,8 @@ As first step I remapped the basic twelve notes in an array then evolved the bas
 I've evolved this logic by defining a triple of characters with duration, note index and octave to get more flexibility.
 
 
-I then had to get the right notes to play for [a famous popular song of Milan](http://www.canzon.milan.it/spartiti/Madonina%20spartito.gif) and map them with the right sequence of characters:
+I then had to get the right notes to play for [a famous popular song of Milan](http://www.canzon.milan.it/spartiti/Madonina%20spartito.gif) and map them with the right sequence of characters. It was a good reason to switch on my Casio keyboard from early 90s
+
 ![](https://github.com/rmanicardi/ouas2019/raw/master/docs/blog/IMG-5818.jpg)
 
 ## Characters
